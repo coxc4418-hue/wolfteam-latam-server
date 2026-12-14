@@ -1,0 +1,26 @@
+# Secrets & local configs
+.env
+config.ini
+*.pem
+*.key
+
+# Build & runtime artifacts
+server/bin/
+*.class
+*.jar
+*.log
+*.gz
+*.bak*
+discord-bot/venv/
+discord-bot/estado.json
+__pycache__/
+web/node_modules/
+web/dist/
+web/.firebase/
+
+# Large client/installer binaries (hosted separately in GitHub Releases)
+*.exe
+*.rar
+*.xfs
+.DS_Store
+Thumbs.db

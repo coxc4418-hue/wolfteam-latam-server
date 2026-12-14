@@ -1,0 +1,17 @@
+[Unit]
+Description=WolfBot - bot de Discord de WolfTeam Latam
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/wolfbot
+ExecStart=/opt/wolfbot/venv/bin/python -u bot.py
+Restart=always
+RestartSec=10
+Nice=15
+CPUQuota=30%
+MemoryMax=250M
+
+[Install]
+WantedBy=multi-user.target

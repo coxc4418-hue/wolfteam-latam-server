@@ -1,0 +1,1196 @@
+{
+ "maps": [
+  {
+   "id": 0,
+   "name": "Battle Zone",
+   "types": [
+    "FM_BATTLE",
+    "FM_BATTLEC_KNIFE",
+    "FM_BATTLEC_PISTOL",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLEC_GRENADE",
+    "FM_TUTORIAL_BATTLE_WOLF_WOLF",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_KNIFE",
+    "FM_HEROC_PISTOL",
+    "FM_HEROC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 1,
+   "name": "Two Temple",
+   "types": [
+    "FM_FLAG",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_ICEHOLD",
+    "FM_FLAGWOLFWAR",
+    "FM_BOMBC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 2,
+   "name": "Covolt Bridge",
+   "types": [
+    "FM_FLAG",
+    "FM_BATTLE",
+    "FM_ADVANCED",
+    "FM_ICEHOLD",
+    "FM_FLAGWOLFWAR",
+    "FM_BATTLEC_KNIFE",
+    "FM_BATTLEC_SNIPER",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_FLAGC_GRENADE",
+    "FM_TUTORIAL_FLOGCLASSIC_WOLF",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_KNIFE",
+    "FM_HEROC_SNIPER",
+    "FM_HEROC_GRENADE",
+    "FM_HEROC_HEAVYWEAPON"
+   ],
+   "img": true
+  },
+  {
+   "id": 3,
+   "name": "Paien Lab",
+   "types": [
+    "FM_FLAG",
+    "FM_BATTLE",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_ICEHOLD",
+    "FM_FLAGWOLFWAR",
+    "FM_BATTLEC_PISTOL",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLEC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_FLAGC_GRENADE",
+    "FM_TUTORIAL_FLOGCLASSIC",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_AI_BATTLE_SINGLE",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_PISTOL",
+    "FM_HEROC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 4,
+   "name": "Base 3275",
+   "types": [
+    "FM_FLAG",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_ICEHOLD",
+    "FM_FLAGWOLFWAR",
+    "FM_BOMBC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 5,
+   "name": "Wolf City",
+   "types": [
+    "FM_FLAG",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_FLAGWOLFWAR",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 6,
+   "name": "Station",
+   "types": [
+    "FM_FLAG",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ADVANCED",
+    "FM_ICEHOLD",
+    "FM_FLAGWOLFWAR",
+    "FM_BOMBC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 7,
+   "name": "Arrival",
+   "types": [
+    "FM_BATTLE",
+    "FM_WOLFHUNT_REVOLT",
+    "FM_WOLFHUNT_COUNTERATTACK",
+    "FM_WOLFHUNT_DOMINATE",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_TUTORIAL_BATTLECLASSIC",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_AI_BATTLE",
+    "FM_AI_BATTLE_PLAYER_VS_AI",
+    "FM_AI_BATTLE_SINGLE",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_GRENADE",
+    "FM_HEROC_HEAVYWEAPON"
+   ],
+   "img": true
+  },
+  {
+   "id": 8,
+   "name": "Storage",
+   "types": [
+    "FM_FLAG",
+    "FM_BATTLE",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_FLAGWOLFWAR",
+    "FM_BATTLEC_PISTOL",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLEC_GRENADE",
+    "FM_BOMBC_GRENADE",
+    "FM_FLAGC_GRENADE",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_PISTOL",
+    "FM_HEROC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 9,
+   "name": "Power Plant",
+   "types": [
+    "FM_FLAGWOLF"
+   ],
+   "img": true
+  },
+  {
+   "id": 10,
+   "name": "Train Factory",
+   "types": [
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ICEHOLD",
+    "FM_BOMBC_GRENADE",
+    "FM_ICEHOLDC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 11,
+   "name": "Rose",
+   "types": [
+    "FM_FLAG",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_FLAGWOLF",
+    "FM_FLAGWOLFWAR",
+    "FM_BOMBC_GRENADE",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 12,
+   "name": "Zeppelin",
+   "types": [
+    "FM_BATTLE",
+    "FM_BATTLEC_SNIPER",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_SNIPER",
+    "FM_HEROC_GRENADE",
+    "FM_HEROC_HEAVYWEAPON"
+   ],
+   "img": true
+  },
+  {
+   "id": 17,
+   "name": "Frozen",
+   "types": [
+    "FM_FLAG",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_FLAGWOLFWAR",
+    "FM_BOMBC_GRENADE",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 18,
+   "name": "City Arena",
+   "types": [
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_BOMBC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 19,
+   "name": "Junk Field",
+   "types": [
+    "FM_BATTLE",
+    "FM_ICEHOLD",
+    "FM_BATTLEC_KNIFE",
+    "FM_BATTLEC_SNIPER",
+    "FM_WOLFHUNT_REVOLT",
+    "FM_WOLFHUNT_COUNTERATTACK",
+    "FM_WOLFHUNT_DOMINATE",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_KNIFE",
+    "FM_HEROC_SNIPER",
+    "FM_HEROC_GRENADE",
+    "FM_HEROC_HEAVYWEAPON"
+   ],
+   "img": true
+  },
+  {
+   "id": 20,
+   "name": "War Plant",
+   "types": [
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_BOMBC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 26,
+   "name": "Sakura",
+   "types": [
+    "FM_FLAG",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_ICEHOLD",
+    "FM_FLAGWOLFWAR",
+    "FM_BOMBC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 31,
+   "name": "Ship",
+   "types": [
+    "FM_BATTLE",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_BATTLEC_KNIFE",
+    "FM_BATTLEC_PISTOL",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLEC_GRENADE",
+    "FM_BOMBC_GRENADE",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_KNIFE",
+    "FM_HEROC_PISTOL",
+    "FM_HEROC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 33,
+   "name": "Wolf Center",
+   "types": [
+    "FM_BOMB",
+    "FM_BOMBC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 34,
+   "name": "Street",
+   "types": [
+    "FM_BATTLE",
+    "FM_ICEHOLD",
+    "FM_BATTLEC_SNIPER",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_SNIPER",
+    "FM_HEROC_GRENADE",
+    "FM_HEROC_HEAVYWEAPON"
+   ],
+   "img": true
+  },
+  {
+   "id": 40,
+   "name": "Crash Bridge",
+   "types": [
+    "FM_FLAGWOLF"
+   ],
+   "img": true
+  },
+  {
+   "id": 41,
+   "name": "Bridge R",
+   "types": [
+    "FM_BATTLE",
+    "FM_ICEHOLD",
+    "FM_BATTLEC_PISTOL",
+    "FM_BATTLEC_SNIPER",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_HERO_BATTLE"
+   ],
+   "img": true
+  },
+  {
+   "id": 43,
+   "name": "Castle",
+   "types": [
+    "FM_FLAG",
+    "FM_FLAGC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 45,
+   "name": "Petra",
+   "types": [
+    "FM_BATTLE",
+    "FM_BATTLEC_SNIPER",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_SNIPER",
+    "FM_HEROC_GRENADE",
+    "FM_HEROC_HEAVYWEAPON"
+   ],
+   "img": true
+  },
+  {
+   "id": 46,
+   "name": "CQC Zone",
+   "types": [
+    "FM_BATTLEC_KNIFE",
+    "FM_HEROC_KNIFE"
+   ],
+   "img": true
+  },
+  {
+   "id": 47,
+   "name": "Sand Storm",
+   "types": [
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_BOMBC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 48,
+   "name": "Underworld",
+   "types": [
+    "FM_BATTLE",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLEC_GRENADE",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 49,
+   "name": "Taksim",
+   "types": [
+    "FM_BATTLE",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLEC_GRENADE",
+    "FM_TUTORIAL_BATTLE_WOLF_WOLF",
+    "FM_LADDER_DM_HUMANVSWOLF",
+    "FM_LADDER_DM_CLASSIC",
+    "FM_LADDER_DM_WOLFCLASSIC",
+    "FM_AI_BATTLE",
+    "FM_AI_BATTLE_PLAYER_VS_AI",
+    "FM_AI_BATTLE_SINGLE",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 50,
+   "name": "Cage",
+   "types": [
+    "FM_WOLFHUNT_REVOLT",
+    "FM_WOLFHUNT_COUNTERATTACK",
+    "FM_WOLFHUNT_DOMINATE"
+   ],
+   "img": true
+  },
+  {
+   "id": 51,
+   "name": "Secret Lab",
+   "types": [
+    "FM_WOLFHUNT_REVOLT",
+    "FM_WOLFHUNT_COUNTERATTACK",
+    "FM_WOLFHUNT_DOMINATE"
+   ],
+   "img": true
+  },
+  {
+   "id": 52,
+   "name": "Sector 7",
+   "types": [
+    "FM_BATTLE",
+    "FM_BATTLEC_SNIPER",
+    "FM_WOLFHUNT_REVOLT",
+    "FM_WOLFHUNT_COUNTERATTACK",
+    "FM_WOLFHUNT_DOMINATE",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_HERO_BATTLE"
+   ],
+   "img": true
+  },
+  {
+   "id": 53,
+   "name": "Battle Zone (Ladder)",
+   "types": [
+    "FM_LADDER_MP_HUMANVSWOLF",
+    "FM_LADDER_MP_CLASSIC",
+    "FM_LADDER_MP_WOLFCLASSIC",
+    "FM_HERO_BATTLE"
+   ],
+   "img": true
+  },
+  {
+   "id": 54,
+   "name": "Stronghold",
+   "types": [
+    "FM_BATTLE",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLEC_GRENADE",
+    "FM_CAPTURE_THE_FLAG",
+    "FM_CAPTURE_THE_FLAG_WOLFvsWOLF",
+    "FM_CAPTURE_THE_FLAG_GRENADE",
+    "FM_HERO_BATTLE",
+    "FM_HEROC_GRENADE"
+   ],
+   "img": true
+  },
+  {
+   "id": 55,
+   "name": "Underworld R",
+   "types": [
+    "FM_BATTLE",
+    "FM_ICEHOLD",
+    "FM_BATTLEC_SNIPER",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_HERO_BATTLE"
+   ],
+   "img": true
+  },
+  {
+   "id": 56,
+   "name": "Topkapi",
+   "types": [
+    "FM_BATTLE",
+    "FM_ICEHOLD",
+    "FM_BATTLEC_SNIPER",
+    "FM_DM_WOLFvsWOLF",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_BATTLEC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_HERO_BATTLE"
+   ],
+   "img": true
+  },
+  {
+   "id": 254,
+   "name": "Mapa aleatorio",
+   "types": [
+    "FM_FLAG",
+    "FM_BATTLE",
+    "FM_BOMB",
+    "FM_BOMBWOLF",
+    "FM_ICEHOLD",
+    "FM_ADVANCED",
+    "FM_FLAGWOLF",
+    "FM_FLAGWOLFWAR",
+    "FM_BATTLEC_KNIFE",
+    "FM_BATTLEC_PISTOL",
+    "FM_BATTLEC_SNIPER",
+    "FM_BATTLE_C_HEAVYWEAPON",
+    "FM_WOLFHUNT_REVOLT",
+    "FM_WOLFHUNT_COUNTERATTACK",
+    "FM_WOLFHUNT_DOMINATE",
+    "FM_DM_WOLFvsWOLF",
+    "FM_FLAGC_GRENADE",
+    "FM_BOMBC_GRENADE",
+    "FM_ICEHOLDC_GRENADE",
+    "FM_BATTLEC_GRENADE"
+   ],
+   "img": true
+  }
+ ],
+ "modes": [
+  {
+   "code": 2,
+   "name": "Deathmatch (Humanos vs Lobos)",
+   "group": "Deathmatch",
+   "fm": "FM_BATTLE",
+   "maps": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    12,
+    19,
+    31,
+    34,
+    41,
+    45,
+    48,
+    49,
+    52,
+    54,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 18,
+   "name": "Deathmatch Humano vs Humano",
+   "group": "Deathmatch",
+   "fm": "FM_BATTLE",
+   "maps": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    12,
+    19,
+    31,
+    34,
+    41,
+    45,
+    48,
+    49,
+    52,
+    54,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 10,
+   "name": "Deathmatch Lobo vs Lobo",
+   "group": "Deathmatch",
+   "fm": "FM_DM_WOLFvsWOLF",
+   "maps": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    12,
+    19,
+    31,
+    34,
+    41,
+    45,
+    48,
+    49,
+    52,
+    54,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 134217746,
+   "name": "Deathmatch Humano vs Humano - Granadas",
+   "group": "Deathmatch",
+   "fm": "FM_BATTLEC_GRENADE",
+   "maps": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    12,
+    19,
+    31,
+    34,
+    41,
+    45,
+    48,
+    49,
+    52,
+    54,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 268435474,
+   "name": "Deathmatch Humano vs Humano - Solo cuchillo",
+   "group": "Deathmatch",
+   "fm": "FM_BATTLEC_KNIFE",
+   "maps": [
+    0,
+    2,
+    19,
+    31,
+    46,
+    254
+   ]
+  },
+  {
+   "code": 536870930,
+   "name": "Deathmatch Humano vs Humano - Solo pistola",
+   "group": "Deathmatch",
+   "fm": "FM_BATTLEC_PISTOL",
+   "maps": [
+    0,
+    3,
+    8,
+    31,
+    41,
+    254
+   ]
+  },
+  {
+   "code": 1073741842,
+   "name": "Deathmatch Humano vs Humano - Francotirador",
+   "group": "Deathmatch",
+   "fm": "FM_BATTLEC_SNIPER",
+   "maps": [
+    2,
+    12,
+    19,
+    34,
+    41,
+    45,
+    52,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 2147483647,
+   "name": "Deathmatch Humano vs Humano - Armas pesadas",
+   "group": "Deathmatch",
+   "fm": "FM_BATTLE_C_HEAVYWEAPON",
+   "maps": [
+    2,
+    7,
+    12,
+    19,
+    34,
+    41,
+    45,
+    52,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 1,
+   "name": "Conquista (Humanos vs Lobos)",
+   "group": "Conquista",
+   "fm": "FM_FLAG",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    17,
+    26,
+    43,
+    254
+   ]
+  },
+  {
+   "code": 17,
+   "name": "Conquista Humano vs Humano",
+   "group": "Conquista",
+   "fm": "FM_FLAG",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    17,
+    26,
+    43,
+    254
+   ]
+  },
+  {
+   "code": 9,
+   "name": "Conquista Lobo vs Lobo",
+   "group": "Conquista",
+   "fm": "FM_FLAGWOLFWAR",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    17,
+    26,
+    254
+   ]
+  },
+  {
+   "code": 129,
+   "name": "Conquista Lobos vs Humanos",
+   "group": "Conquista",
+   "fm": "FM_FLAGWOLF",
+   "maps": [
+    1,
+    3,
+    4,
+    5,
+    8,
+    9,
+    11,
+    17,
+    26,
+    40,
+    254
+   ]
+  },
+  {
+   "code": 134217745,
+   "name": "Conquista Humano vs Humano - Granadas",
+   "group": "Conquista",
+   "fm": "FM_FLAGC_GRENADE",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    17,
+    26,
+    43,
+    254
+   ]
+  },
+  {
+   "code": 65,
+   "name": "Ex-Conquista",
+   "group": "Ex-Conquista",
+   "fm": "FM_ADVANCED",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    17,
+    26,
+    254
+   ]
+  },
+  {
+   "code": 32,
+   "name": "Ice Hold (Humanos vs Lobos)",
+   "group": "Ice Hold",
+   "fm": "FM_ICEHOLD",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    10,
+    19,
+    26,
+    34,
+    41,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 48,
+   "name": "Ice Hold Humano vs Humano",
+   "group": "Ice Hold",
+   "fm": "FM_ICEHOLD",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    10,
+    19,
+    26,
+    34,
+    41,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 134217776,
+   "name": "Ice Hold Humano vs Humano - Granadas",
+   "group": "Ice Hold",
+   "fm": "FM_ICEHOLDC_GRENADE",
+   "maps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    10,
+    19,
+    26,
+    34,
+    41,
+    55,
+    56,
+    254
+   ]
+  },
+  {
+   "code": 4,
+   "name": "Destruccion (Humanos vs Lobos)",
+   "group": "Destruccion",
+   "fm": "FM_BOMB",
+   "maps": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    11,
+    17,
+    18,
+    20,
+    26,
+    31,
+    33,
+    47,
+    254
+   ]
+  },
+  {
+   "code": 20,
+   "name": "Destruccion Humano vs Humano",
+   "group": "Destruccion",
+   "fm": "FM_BOMB",
+   "maps": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    11,
+    17,
+    18,
+    20,
+    26,
+    31,
+    33,
+    47,
+    254
+   ]
+  },
+  {
+   "code": 132,
+   "name": "Destruccion Lobos vs Humanos",
+   "group": "Destruccion",
+   "fm": "FM_BOMBWOLF",
+   "maps": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    11,
+    17,
+    18,
+    20,
+    26,
+    31,
+    47,
+    254
+   ]
+  },
+  {
+   "code": 134217748,
+   "name": "Destruccion Humano vs Humano - Granadas",
+   "group": "Destruccion",
+   "fm": "FM_BOMBC_GRENADE",
+   "maps": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    11,
+    17,
+    18,
+    20,
+    26,
+    31,
+    33,
+    47,
+    254
+   ]
+  },
+  {
+   "code": 384,
+   "name": "Wolfhunt Revuelta",
+   "group": "Wolfhunt",
+   "fm": "FM_WOLFHUNT_REVOLT",
+   "maps": [
+    7,
+    19,
+    50,
+    51,
+    52,
+    254
+   ]
+  },
+  {
+   "code": 2432,
+   "name": "Wolfhunt Contraataque",
+   "group": "Wolfhunt",
+   "fm": "FM_WOLFHUNT_COUNTERATTACK",
+   "maps": [
+    7,
+    19,
+    50,
+    51,
+    52,
+    254
+   ]
+  },
+  {
+   "code": 6528,
+   "name": "Wolfhunt Dominacion",
+   "group": "Wolfhunt",
+   "fm": "FM_WOLFHUNT_DOMINATE",
+   "maps": [
+    7,
+    19,
+    50,
+    51,
+    52,
+    254
+   ]
+  },
+  {
+   "code": 262658,
+   "name": "AI-Deathmatch (contra bots)",
+   "group": "AI-Deathmatch",
+   "fm": "FM_AI_BATTLE",
+   "maps": [
+    7,
+    49
+   ]
+  },
+  {
+   "code": 65538,
+   "name": "Hero match",
+   "group": "Hero match",
+   "fm": "FM_HERO_BATTLE",
+   "maps": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    12,
+    19,
+    31,
+    34,
+    41,
+    45,
+    48,
+    49,
+    52,
+    53,
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "code": 65554,
+   "name": "Hero match Humano vs Humano",
+   "group": "Hero match",
+   "fm": "FM_HERO_BATTLE",
+   "maps": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    12,
+    19,
+    31,
+    34,
+    41,
+    45,
+    48,
+    49,
+    52,
+    53,
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "code": 134283282,
+   "name": "Hero match - Granadas",
+   "group": "Hero match",
+   "fm": "FM_HEROC_GRENADE",
+   "maps": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    12,
+    19,
+    31,
+    34,
+    45,
+    48,
+    49,
+    54
+   ]
+  },
+  {
+   "code": 268501010,
+   "name": "Hero match - Solo cuchillo",
+   "group": "Hero match",
+   "fm": "FM_HEROC_KNIFE",
+   "maps": [
+    0,
+    2,
+    19,
+    31,
+    46
+   ]
+  },
+  {
+   "code": 536936466,
+   "name": "Hero match - Solo pistola",
+   "group": "Hero match",
+   "fm": "FM_HEROC_PISTOL",
+   "maps": [
+    0,
+    3,
+    8,
+    31
+   ]
+  },
+  {
+   "code": 1073807378,
+   "name": "Hero match - Francotirador",
+   "group": "Hero match",
+   "fm": "FM_HEROC_SNIPER",
+   "maps": [
+    2,
+    12,
+    19,
+    34,
+    45
+   ]
+  }
+ ]
+}

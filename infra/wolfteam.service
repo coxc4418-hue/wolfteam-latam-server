@@ -1,0 +1,16 @@
+[Unit]
+Description=Servidor WolfTeam (Java)
+After=network-online.target mariadb.service apache2.service
+Wants=network-online.target
+
+[Service]
+User=wolfteam
+WorkingDirectory=/opt/wolfteam/wtserver
+ExecStart=/bin/sh -c 'sleep infinity | /usr/bin/java -Xms128m -Xmx512m -cp bin:. wtserver.WTServer'
+Restart=always
+RestartSec=5
+StandardOutput=append:/opt/wolfteam/wtserver/consola.log
+StandardError=append:/opt/wolfteam/wtserver/consola.log
+
+[Install]
+WantedBy=multi-user.target

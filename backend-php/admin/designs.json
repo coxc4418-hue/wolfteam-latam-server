@@ -1,0 +1,187 @@
+{
+ "groups": [
+  {
+   "id": "alas",
+   "name": "Alas de Demonio",
+   "desc": "MOCHILA LEGENDARIA: alas de demonio de membrana y hueso en la espalda del lobo. Rojo sangre en el equipo rojo, violeta abismal en el azul.",
+   "items": [
+    {
+     "id": 13010,
+     "name": "Alas de Demonio",
+     "kind": "Mochila"
+    }
+   ]
+  },
+  {
+   "id": "eclipse",
+   "name": "Set Eclipse Imperial",
+   "desc": "LEGENDARIO: negro con cristal morado brillante y detalles en oro, emblema del lobo dorado.",
+   "items": [
+    {
+     "id": 3150,
+     "name": "M4A1 Eclipse Imperial",
+     "kind": "Principal"
+    },
+    {
+     "id": 1031,
+     "name": "Deagle Eclipse Imperial",
+     "kind": "Secundaria"
+    }
+   ]
+  },
+  {
+   "id": "trueno",
+   "name": "Set Trueno",
+   "desc": "Acero de tormenta con rayos azules; las armas de fuego sueltan una chispa eléctrica al disparar.",
+   "items": [
+    {
+     "id": 3062,
+     "name": "FANAS AT Trueno",
+     "kind": "Principal"
+    },
+    {
+     "id": 1006,
+     "name": "DE-50 Trueno",
+     "kind": "Secundaria"
+    },
+    {
+     "id": 2005,
+     "name": "K3-TK Trueno",
+     "kind": "Cuchillo"
+    }
+   ]
+  },
+  {
+   "id": "dogfight",
+   "name": "Set Dogfight",
+   "desc": "Blanco táctico con stickers Dogfight y XEMB, inspirado en la XEM-8 blanca.",
+   "items": [
+    {
+     "id": 3068,
+     "name": "XEM-8 Dogfight",
+     "kind": "Principal"
+    },
+    {
+     "id": 1004,
+     "name": "USF-40 Dogfight",
+     "kind": "Secundaria"
+    }
+   ]
+  },
+  {
+   "id": "pride",
+   "name": "Set Pride",
+   "desc": "Arcoíris con stickers Love is Love, corazones y banderas.",
+   "items": [
+    {
+     "id": 3115,
+     "name": "XEM-8 Pride",
+     "kind": "Principal"
+    },
+    {
+     "id": 1009,
+     "name": "DE-50 Pride",
+     "kind": "Secundaria"
+    }
+   ]
+  },
+  {
+   "id": "legend",
+   "name": "XEM-8 Legend Royal",
+   "desc": "Oro antiguo mate con partes negras, estilo Legend Royal oficial.",
+   "items": [
+    {
+     "id": 3080,
+     "name": "XEM-8 Legend Royal",
+     "kind": "Principal"
+    }
+   ]
+  },
+  {
+   "id": "dragon",
+   "name": "AK-47 Oro Dragón",
+   "desc": "Skin dorada con dragón para la AKEI-47 (generada con Meshy).",
+   "items": [
+    {
+     "id": 3002,
+     "name": "AKEI-47 Oro Dragón",
+     "kind": "Principal"
+    }
+   ]
+  },
+  {
+   "id": "neon",
+   "name": "Colección Beta Neón",
+   "desc": "Skins fluorescentes exclusivas para colaboradores de la beta.",
+   "items": [
+    {
+     "id": 3046,
+     "name": "SZ-552 AW Neón",
+     "kind": "Principal"
+    },
+    {
+     "id": 5008,
+     "name": "TOMMY-45 Neón",
+     "kind": "Subfusil"
+    },
+    {
+     "id": 1012,
+     "name": "KARAKAL UAE Neón",
+     "kind": "Secundaria"
+    }
+   ]
+  },
+  {
+   "id": "mochilas",
+   "name": "Mochilas con tapa y logo",
+   "desc": "Mochilas del lobo con tapa redondeada y el logo de WolfTeam (roja y azul según el equipo).",
+   "items": [
+    {
+     "id": 13001,
+     "name": "Mochila For noncom 10A",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13002,
+     "name": "Mochila For noncom 10B",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13003,
+     "name": "Mochila Company officer 15A",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13004,
+     "name": "Mochila Company officer 15B",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13005,
+     "name": "Mochila Starter Pack 15C",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13006,
+     "name": "Mochila Pro Pack 20C",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13007,
+     "name": "Mochila Classic Pack (WWII)",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13008,
+     "name": "Mochila Complete Battle Pack",
+     "kind": "Mochila"
+    },
+    {
+     "id": 13009,
+     "name": "Mochila Calabaza con logo",
+     "kind": "Mochila"
+    }
+   ]
+  }
+ ]
+}

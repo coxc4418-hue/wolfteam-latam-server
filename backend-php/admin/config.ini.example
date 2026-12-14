@@ -1,0 +1,6 @@
+[database]
+host = 127.0.0.1
+port = 3306
+name = wolfteam
+user = wt
+pass = CHANGE_ME_MYSQL_PASS
